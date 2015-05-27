@@ -1,5 +1,6 @@
 Welcome to the feed_rss_sample wiki!
-```ruby require 'rss'
+```ruby
+require 'rss'
 require 'open-uri'
 
 class Feed
